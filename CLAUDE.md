@@ -2,6 +2,11 @@
 
 Zeiler & Fergus DeconvNet reimplemented in modern PyTorch.
 
+## Commits and pushes
+
+- Commit and push without asking (personal repo). Conventional Commits, one commit per conceptual change.
+- I review every commit in Perspica. The user-level hook `~/.claude/hooks/perspica-turn.py` opens a turn's commits when the checked-out branch's HEAD moves. If commits land where it can't see them (another branch, a worktree), open them yourself at the end of the turn: `cd <repo> && perspica --git <start>..<branch> --web` with `run_in_background`, and give me the URL.
+
 ## Agent skills
 
 ### Issue tracker
